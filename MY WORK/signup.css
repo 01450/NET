@@ -1,0 +1,130 @@
+/* Signup Navbar */
+.signup-nav {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  padding: 20px 50px;
+  z-index: 2;
+}
+
+/* Flex container */
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.logo a {
+  color: #e50914;
+  font-size: 32px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Background */
+.signup-bg {
+  height: 100vh;
+  background: url('https://assets.nflxext.com/ffe/siteui/vlv3/9bcbf6d6-0d2e-4b6d-9f88-6e5cb364a7e3/1d4b77b6-4e0f-4f62-a6b6-2c1e0c54fa5f/NG-en-20240115-popsignuptwoweeks-perspective_alpha_website_large.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* Dark overlay */
+.signup-bg::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+}
+
+/* Navbar */
+.signup-nav {
+  position: absolute;
+  top: 20px;
+  left: 50px;
+  z-index: 2;
+}
+
+.logo a {
+  color: #e50914;
+  font-size: 32px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Form Container */
+.signup-container {
+  position: relative;
+  z-index: 2;
+  max-width: 400px;
+  margin: auto;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.85);
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.signup-container h2 {
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.signup-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 4px;
+  background: #333;
+  color: #fff;
+}
+
+.signup-container input:focus {
+  outline: none;
+  background: #444;
+}
+
+/* Button */
+.signup-container button {
+  width: 100%;
+  padding: 12px;
+  background: #e50914;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signup-container button:hover {
+  background: #f6121d;
+}
+
+/* Login text */
+.login-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.login-text a {
+  color: #fff;
+  text-decoration: none;
+}
+h2{
+    color: white;
+}

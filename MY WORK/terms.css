@@ -1,0 +1,101 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: #111;
+}
+
+.logo {
+  color: #e50914;
+}
+
+.nav-links a {
+  margin-right: 20px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.signin-btn {
+  background: #e50914;
+  padding: 8px 15px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+/* Hero */
+.terms-hero {
+  height: 50vh;
+  background: url('https://wallpaperaccess.com/full/1067000.jpg') center/cover;
+  display: flex;
+  align-items: center;
+  padding: 50px;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.7);
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.overlay h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* Content */
+.terms-content {
+  padding: 50px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.container h2 {
+  margin-top: 25px;
+  color: #e50914;
+}
+
+.container p {
+  margin-top: 10px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  padding: 30px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.footer-links {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #999;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}

@@ -1,0 +1,93 @@
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: #111;
+}
+
+.logo {
+  color: #e50914;
+}
+
+.search-bar {
+  padding: 10px;
+  width: 250px;
+  border-radius: 4px;
+  border: none;
+}
+
+/* Hero */
+.tv-hero {
+  height: 60vh;
+  background: url('https://wallpapercave.com/wp/wp4056410.jpg') center/cover;
+  display: flex;
+  align-items: center;
+  padding: 50px;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+}
+
+/* Sections */
+.category {
+  padding: 40px 50px;
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+
+/* Cards */
+.card {
+  min-width: 180px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+/* Buttons */
+.card-buttons {
+  display: flex;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+.play-btn {
+  flex: 1;
+  background: #e50914;
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.list-btn {
+  flex: 1;
+  background: #333;
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.list-btn.active {
+  background: green;
+}
